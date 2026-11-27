@@ -1,9 +1,9 @@
 /*
  * The Great Pizza Disaster of 2026 🍕
  *
- * Ahmed is starving at 2 AM, and Khaled the delivery guy
+ * Ahmed is starving at 2 AM, and khalid the delivery guy
  * has lost his way because his GPS stopped working.
- * Help Khaled deliver the pizza before it turns into a frisbee!
+ * Help khalid deliver the pizza before it turns into a frisbee!
  */
 
 /*
@@ -52,7 +52,7 @@ let isEven = minutesWaiting % 2 === 0;
 // 5️⃣ Operator Precedence
 // ==========================================
 console.log(2 + 3 * 4 - 1); // 13
-console.log((2 + 3) * (4 - 1)); // 15
+console.log((2 + 3) * (4 - 1));  // 15
 
 
 // ==========================================
@@ -97,8 +97,8 @@ console.log(`student name : ${name}, pizza flavor ${pizzaFlavor} minutes waiting
 
 let topping = ["cheese", "pepperoni", "mushrooms"];
 let order = {
-    customer,
-    flavor ,
+    customer  :name,
+    flavor : pizzaFlavor,
     isDelivered : false
 };
 order.isDelivered =true;
@@ -136,4 +136,4 @@ for(let i = 0; i < stops.length; i++){
 
 
 
-// 🍕 GOOD LUCK! HELP KHALED DELIVER AHMED'S PIZZA! 🍕
+// 🍕 GOOD LUCK! HELP khalid DELIVER AHMED'S PIZZA! 🍕
